@@ -1,0 +1,451 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>امتحانات قواعد البيانات</title>
+<meta name="claude:search" content="امتحانات تدريبية في مادة قواعد البيانات بالعربي، اختيار من متعدد وصح وغلط. أربعة أجزاء حسب صفحات الملزمة وامتحان شامل من 100 سؤال مع تصحيح ودرجة.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=JetBrains+Mono&display=swap">
+<style>
+:root{--bg:#000;--card:#121212;--fg:#fff;--mute:#c4c4c4;--line:#383838;--accent:#0369a1;--on:#fff;--tint:#08222f;--ink:#7dd3fc;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.7 Cairo,Tahoma,sans-serif;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:760px;margin:auto;padding-block:24px 110px;direction:rtl}
+h1{font-size:1.8rem;margin:0 0 4px}h2{font-size:1.3rem;margin:0 0 12px}
+p{margin:0 0 16px;color:var(--mute)}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;padding:8px 16px}
+button:focus-visible,label:focus-within{outline:3px solid var(--accent);outline-offset:2px}
+.primary{background:var(--accent);color:var(--on);border-color:var(--accent);font-weight:600}
+.menu{display:grid;gap:10px}.menu button{text-align:right;padding:16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.menu span{color:var(--mute);font-size:.85rem}.menu .primary span{color:var(--on)}
+.q{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:12px}
+.q h3{font-size:1rem;margin:0 0 10px;unicode-bidi:plaintext;white-space:pre-wrap}
+label{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin-top:6px;cursor:pointer}
+label input{appearance:none;-webkit-appearance:none;margin:2px 0 0;width:22px;height:22px;flex:none;border:2px solid var(--fg);border-radius:50%;display:grid;place-items:center;font:800 14px/1 Cairo,sans-serif}
+label span{unicode-bidi:plaintext;white-space:pre-wrap;flex:1;min-width:0;overflow-wrap:anywhere}
+label.ok{border:2px solid var(--accent);background:var(--tint);font-weight:600}
+label.ok input{background:var(--accent);border-color:var(--accent)}label.ok input::after{content:"✓";color:var(--on)}
+label.bad{border:2px solid var(--fg)}label.bad span{text-decoration:line-through}
+label.bad input{background:var(--fg)}label.bad input::after{content:"✕";color:var(--bg)}
+.why{margin:6px 0 0;padding:8px 14px;font-size:.92rem;background:var(--tint);border-radius:8px;border:1px dashed var(--accent)}
+.why div{unicode-bidi:plaintext}
+.verdict{margin-top:10px;font-weight:800;color:var(--ink)}
+.num{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--fg);color:var(--bg);font-weight:800;flex:none}
+.menu .num{color:#fff}
+.num svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.menu button{align-items:center;justify-content:flex-start!important;border:2px solid var(--fg)}
+.menu .primary{border-color:var(--accent)}.menu .primary .num{background:var(--on);color:var(--accent)}
+.menu .txt{display:grid;color:inherit;font-size:1rem;flex:1;min-width:0}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);direction:rtl;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+#score{font-size:1.4rem;font-weight:800;color:var(--ink)}
+/* 3d */
+.num,.menu .primary .num{width:54px;height:54px;border-radius:16px;color:#fff;background:linear-gradient(145deg,#38bdf8,#0369a1 55%,#075985);box-shadow:inset 0 2px 1px rgba(255,255,255,.45),inset 0 -4px 6px rgba(0,0,0,.45),0 5px 0 #0c4a6e,0 10px 14px rgba(0,0,0,.6);transform:perspective(200px) rotateX(10deg)}
+.menu .primary .num{color:#0369a1;background:linear-gradient(145deg,#fff,#e4e4e4 55%,#a9a9a9);box-shadow:inset 0 2px 1px #fff,inset 0 -4px 6px rgba(0,0,0,.25),0 5px 0 #6f6f6f,0 10px 14px rgba(0,0,0,.5)}
+.num svg{filter:drop-shadow(0 2px 1px rgba(0,0,0,.45));stroke-width:2.1}
+.menu button{border:1px solid var(--line);box-shadow:0 4px 0 #2a2a2a}.menu .primary{box-shadow:0 4px 0 #0c4a6e}
+label input{width:26px;height:26px;border:0;background:radial-gradient(circle at 35% 28%,#8a8a8a,#2b2b2b 55%,#0d0d0d);box-shadow:inset 0 -2px 3px rgba(0,0,0,.6),0 3px 4px rgba(0,0,0,.7),0 0 0 1px #555}
+label.ok input{background:radial-gradient(circle at 35% 28%,#7dd3fc,#0369a1 58%,#0c4a6e);box-shadow:inset 0 -2px 3px rgba(0,0,0,.5),0 3px 5px rgba(0,0,0,.7),0 0 0 1px #38bdf8}
+label.bad input{background:radial-gradient(circle at 35% 28%,#fff,#d6d6d6 55%,#8c8c8c)}label.bad input::after{color:#000}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:16px}
+.stat{background:var(--card);border:1px solid var(--accent);border-radius:12px;padding:10px 6px;text-align:center;display:grid;box-shadow:0 4px 0 #0c4a6e}
+.stat b{font-size:1.8rem;line-height:1.3;color:var(--ink)}.stat span{font-size:.85rem}.stat small{color:var(--mute)}
+.head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}.head h2{margin:0}
+.out{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.qtop{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.rate{font-size:.78rem;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:1px 10px}
+/* answer badges */
+label{position:relative;align-items:center;border-radius:14px;padding:10px 12px;gap:14px;background:linear-gradient(180deg,#1b1b1b,#101010);box-shadow:0 3px 0 #262626}
+label input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.mk{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font:800 1.05rem/1 Cairo,Tahoma,sans-serif;color:#7dd3fc;background:linear-gradient(145deg,#3a3a3a,#1c1c1c 55%,#0a0a0a);box-shadow:inset 0 2px 1px rgba(255,255,255,.22),inset 0 -3px 4px rgba(0,0,0,.6),0 4px 0 #0c4a6e,0 6px 9px rgba(0,0,0,.6);text-shadow:0 2px 2px rgba(0,0,0,.8)}
+label:has(input:enabled):hover{border-color:#38bdf8}
+label.ok{background:linear-gradient(180deg,#0b3349,#071f2e);box-shadow:0 3px 0 #0369a1}
+label.ok .mk{color:#fff;font-size:1.25rem;background:linear-gradient(145deg,#38bdf8,#0369a1 55%,#075985);box-shadow:inset 0 2px 1px rgba(255,255,255,.5),inset 0 -3px 4px rgba(0,0,0,.45),0 4px 0 #0c4a6e,0 0 14px rgba(56,189,248,.65)}
+label.bad .mk{color:#0369a1;text-shadow:none;font-size:1.2rem;background:linear-gradient(145deg,#fff,#e2e2e2 55%,#a5a5a5);box-shadow:inset 0 2px 1px #fff,inset 0 -3px 4px rgba(0,0,0,.25),0 4px 0 #6a6a6a,0 6px 9px rgba(0,0,0,.6)}
+/* interactive menu icons */
+.menu button{transition:transform .15s,box-shadow .15s,border-color .15s;touch-action:manipulation}
+.num{transition:transform .18s ease-out}
+.menu button:hover{transform:translateY(-3px);border-color:#38bdf8}
+.menu button:active{transform:translateY(3px);box-shadow:0 1px 0 #2a2a2a}
+.prog{display:block;height:6px;border-radius:9px;background:rgba(255,255,255,.14);overflow:hidden;margin-top:4px}
+.prog i{display:block;height:100%;background:#38bdf8}.menu .primary .prog i{background:#fff}
+@media (prefers-reduced-motion:no-preference){
+.num svg{animation:float 3s ease-in-out infinite}
+.menu button:nth-child(2) svg{animation-delay:.4s}.menu button:nth-child(3) svg{animation-delay:.8s}.menu button:nth-child(4) svg{animation-delay:1.2s}.menu button:nth-child(5) svg{animation-delay:1.6s}
+.menu button.go .num{animation:flip .45s ease-in-out}
+}
+@keyframes float{50%{transform:translateY(-3px) scale(1.08)}}
+@keyframes flip{50%{transform:perspective(220px) rotateY(180deg) scale(1.3)}100%{transform:perspective(220px) rotateY(360deg)}}
+.stats .stat{color:var(--fg);border:1px solid var(--accent);border-radius:14px;padding:12px 4px 10px;justify-items:center;align-content:start;gap:2px;transition:transform .15s,box-shadow .15s;box-shadow:0 4px 0 #0c4a6e;touch-action:manipulation}
+.stat .num{width:46px;height:46px;border-radius:14px;margin-bottom:8px}
+.stats .stat:hover{transform:translateY(-3px);border-color:#38bdf8}
+.stats .stat:active{transform:translateY(3px);box-shadow:0 1px 0 #0c4a6e}
+@media (prefers-reduced-motion:no-preference){.stat:nth-child(2) svg{animation-delay:.5s}.stat:nth-child(3) svg{animation-delay:1s}.stat.go .num{animation:flip .45s ease-in-out}}
+/* glass answer badges */
+label .mk,label.ok .mk,label.bad .mk{text-shadow:none}
+label .mk{color:#bae6fd;background:linear-gradient(145deg,rgba(186,230,253,.22),rgba(56,189,248,.05));border:1px solid rgba(186,230,253,.45);box-shadow:inset 0 1px 1px rgba(255,255,255,.45),0 4px 10px rgba(0,0,0,.35)}
+label.ok .mk{color:#fff;background:linear-gradient(145deg,rgba(125,211,252,.6),rgba(3,105,161,.35));border-color:#bae6fd;box-shadow:inset 0 1px 2px rgba(255,255,255,.6),0 0 16px rgba(56,189,248,.7)}
+label.bad .mk{color:#fff;background:linear-gradient(145deg,rgba(255,255,255,.3),rgba(255,255,255,.08));border-color:#fff;box-shadow:inset 0 1px 2px rgba(255,255,255,.6),0 4px 10px rgba(0,0,0,.35)}
+/* glass, interactive badges and exit */
+.out,.head .out,.bar .out{display:inline-flex;align-items:center;gap:10px;color:#fff;background:linear-gradient(145deg,rgba(186,230,253,.18),rgba(56,189,248,.05));border:1px solid rgba(186,230,253,.45);border-radius:14px;padding:6px 14px 6px 8px;box-shadow:inset 0 1px 1px rgba(255,255,255,.35),0 4px 12px rgba(0,0,0,.35);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:transform .15s,box-shadow .15s;touch-action:manipulation}
+.xi{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:rgba(186,230,253,.16);border:1px solid rgba(186,230,253,.45);transition:transform .18s ease-out}
+.xi svg{width:20px;height:20px;fill:none;stroke:#bae6fd;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.out:hover{transform:translateY(-2px);box-shadow:inset 0 1px 1px rgba(255,255,255,.45),0 0 16px rgba(56,189,248,.6)}
+.out:active{transform:scale(.95)}
+label .mk{transition:transform .18s ease-out,box-shadow .18s}
+label:has(input:enabled):hover .mk{transform:perspective(160px) rotateY(-20deg) scale(1.15);box-shadow:inset 0 1px 1px rgba(255,255,255,.6),0 0 14px rgba(56,189,248,.7)}
+label:has(input:enabled):active .mk{transform:scale(.85)}
+@media (prefers-reduced-motion:no-preference){
+label.ok .mk,label.bad .mk{animation:pop .5s ease-out}
+.out.go .xi{animation:flip .45s ease-in-out}
+}
+@keyframes pop{0%{transform:scale(.6) rotate(-25deg)}60%{transform:scale(1.3) rotate(8deg)}100%{transform:none}}
+/* no fixed strip: the summary sits after the last question */
+.bar{position:static;border:1px solid var(--line);border-radius:14px;padding:12px}
+/* rain and sea */
+#bg{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:linear-gradient(180deg,#02060c 0%,#061a2e 55%,#0a3252 100%)}
+#bg .drop{position:absolute;top:-12%;width:2px;border-radius:2px;background:linear-gradient(transparent,#bae6fd);animation:rain linear infinite}
+#bg svg{position:absolute;left:0;bottom:0;width:200%;animation:sea linear infinite}
+@keyframes rain{to{transform:translate(-40px,125vh)}}
+@keyframes sea{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){#bg .drop,#bg svg{animation:none}}
+.q,.stat,.menu button:not(.primary),.bar{background:rgba(8,16,24,.84);}
+.stat,.menu button:not(.primary),.bar{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+/* see-through glass: icons and cards show the rain and sea behind them */
+.num,.menu .num,.menu .primary .num,.stat .num{color:#e0f2fe;background:linear-gradient(145deg,rgba(255,255,255,.28),rgba(186,230,253,.06) 45%,rgba(56,189,248,.16));border:1px solid rgba(224,242,254,.55);box-shadow:inset 0 1px 1px rgba(255,255,255,.7),inset 0 -8px 14px rgba(56,189,248,.18),0 8px 18px rgba(0,0,0,.3);-webkit-backdrop-filter:blur(3px) saturate(1.6);backdrop-filter:blur(3px) saturate(1.6)}
+.q,.stat,.menu button:not(.primary),.bar{background:rgba(8,18,30,.42);border:1px solid rgba(186,230,253,.28)}
+.menu .primary{background:linear-gradient(145deg,rgba(56,189,248,.45),rgba(3,105,161,.35));border:1px solid rgba(224,242,254,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+label{background:linear-gradient(145deg,rgba(255,255,255,.09),rgba(255,255,255,.02));border-color:rgba(186,230,253,.25)}
+label.ok{background:rgba(56,189,248,.24)}
+label .mk{background:linear-gradient(145deg,rgba(255,255,255,.3),rgba(186,230,253,.04) 45%,rgba(56,189,248,.14));border-color:rgba(224,242,254,.55)}
+/* 3D glass spheres instead of boxes */
+.author{display:table;margin:2px 0 10px;padding:2px 16px;border-radius:99px;font-weight:800;color:#e0f2fe;border:1px solid rgba(224,242,254,.45);background:linear-gradient(145deg,rgba(255,255,255,.18),rgba(56,189,248,.08));box-shadow:inset 0 1px 1px rgba(255,255,255,.5)}
+.num,.menu .num,.menu .primary .num,.stat .num,label .mk,label.ok .mk,label.bad .mk,.xi{position:relative;border-radius:50%;border:0;color:#fff;background:radial-gradient(circle at 50% 118%,rgba(186,230,253,.85),transparent 52%),radial-gradient(circle at 35% 28%,rgba(125,211,252,.75),rgba(3,105,161,.55) 48%,rgba(8,47,73,.85) 78%);box-shadow:inset 0 -5px 9px rgba(2,20,35,.55),inset 0 0 0 1px rgba(224,242,254,.4),0 9px 12px rgba(0,0,0,.5)}
+.num::before,label .mk::before,.xi::before{content:"";position:absolute;top:6%;left:18%;width:52%;height:30%;border-radius:50%;background:linear-gradient(rgba(255,255,255,.85),rgba(255,255,255,0));pointer-events:none}
+.num,.menu .num{width:58px;height:58px}.stat .num{width:54px;height:54px}label .mk{width:42px;height:42px}.xi{width:34px;height:34px}
+label.ok .mk{background:radial-gradient(circle at 50% 118%,#fff,transparent 55%),radial-gradient(circle at 35% 28%,#bae6fd,#0ea5e9 48%,#075985 80%);box-shadow:inset 0 -5px 9px rgba(2,40,70,.45),0 0 18px rgba(56,189,248,.85)}
+label.bad .mk{color:#0c2233;background:radial-gradient(circle at 35% 28%,#fff,#dbe7ee 50%,#7d93a1 85%);box-shadow:inset 0 -5px 9px rgba(0,0,0,.25),0 9px 12px rgba(0,0,0,.5)}
+/* fewer, fainter drops while answering */
+body.solving #bg .drop{opacity:.12!important}body.solving #bg .drop:not(:nth-of-type(5n)){display:none}
+.login{max-width:360px;margin:6vh auto 0;display:grid;justify-items:center;gap:10px;text-align:center;padding:26px 20px;border-radius:28px;border:1px solid rgba(224,242,254,.4);background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(56,189,248,.05));box-shadow:inset 0 1px 1px rgba(255,255,255,.5),0 24px 40px rgba(0,0,0,.45);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.login .num{width:92px;height:92px;display:grid;place-items:center}.login .num svg{width:46px;height:46px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round}
+.login h1{font-size:1.5rem}.login p{margin:0}
+.login input{width:100%;box-sizing:border-box;font:inherit;text-align:center;color:#fff;padding:10px 16px;border-radius:99px;border:1px solid rgba(224,242,254,.45);background:rgba(2,20,35,.55);box-shadow:inset 0 3px 8px rgba(0,0,0,.45)}
+.login input:focus-visible{outline:3px solid #7dd3fc}
+.login .primary{width:100%;border-radius:99px;padding:10px;border:1px solid rgba(224,242,254,.6);background:linear-gradient(180deg,#38bdf8,#0369a1);box-shadow:inset 0 2px 1px rgba(255,255,255,.6),0 5px 0 #0c4a6e,0 10px 16px rgba(0,0,0,.4)}
+.login .primary:active{transform:translateY(4px);box-shadow:0 1px 0 #0c4a6e}
+.err{color:#fecaca;font-size:.9rem;min-height:1.4em}
+.hi{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.hi .out{padding:6px 16px}
+</style>
+<div id="bg" aria-hidden="true"></div>
+<main id="app"></main>
+<div class="bar" id="bar" hidden></div>
+<script>
+// M: [question, correct, wrong..., "!note"]   T: [statement, 1|0, note]
+const S=[
+{t:"الجزء الأول",p:"صفحات 1 – 5",
+M:[
+["شرط المفتاح الأساسي يطبق على","العمود","الفهرس","الجدول","الصف"],
+["مخطط ERD يستخدم في النموذج","المفاهيمي","المادي","المنطقي","الشبكي"],
+["الكيان في التصميم المفاهيمي يقابله في قاعدة البيانات","الجدول","العمود","الفهرس","الصف"],
+["الصفة في التصميم المفاهيمي تصبح في التصميم المنطقي","عمود","سجل","جدول","فهرس"],
+["يدعم النمط الهرمي العلاقات من النوع","رأس بأطراف","أطراف بأطراف","التكرار الذاتي","كل ما سبق"],
+["يدعم النمط الشبكي العلاقات من النوع","أطراف بأطراف","رأس بأطراف فقط","طرف بطرف فقط","لا شيء مما سبق"],
+["يدعم النمط العلائقي العلاقات","1:1 و 1:M و M:M","1:1 فقط","1:M فقط","M:M فقط"],
+["في مرحلة التصميم التصوري (المفاهيمي)","يمكن اكتشاف بيانات جديدة","يجري التطبيع","تُكتب استعلامات القاعدة","تُكتب جمل DDL"],
+["يجري التطبيع في مرحلة التصميم","المنطقي","المفاهيمي","المادي","الفحص"],
+["في مرحلة التصميم المادي","تُكتب جمل DDL لتعريف بيانات القاعدة","يجري التطبيع","تُنمذج البيانات باستخدام ERD","تُجمع المتطلبات"],
+["وحدة التخزين الأساسية في قاعدة البيانات هي","الجدول","السجل","الحقل","لا شيء مما سبق"],
+["المفتاح الذي يعرّف السجل بشكل وحيد هو","المفتاح الأساسي","المفتاح الضعيف","المفتاح الثانوي","المفتاح الأجنبي"],
+["المفتاح الأساسي لجدول عندما يظهر في جدول آخر يسمى","مفتاح أجنبي","مفتاح أساسي","مفتاح ثانوي","مفتاح ضعيف"],
+["يمكن ضم جدولين باستعمال","المفتاح الأساسي في جدول والأجنبي في الآخر","أي عمود في أحد الجدولين","عمود من الجدول نفسه فقط","لا شيء مما سبق"],
+["الشخص أو الحدث أو الشيء الذي نحتفظ بمعلومات عنه هو","الكيان","السجل","مدير قواعد البيانات","السمة"],
+["كيان يعتمد وجوده في ERD على وجود كيان آخر","الكيان الضعيف","الكيان القوي","الكيان المركب","لا شيء مما سبق"],
+["من الأمثلة على الكيان","العميل","اسم العميل","جنسية العميل","كل ما سبق"],
+["من الأمثلة على السمة (الخاصية)","اسم الموظف","الموظف","جدول الموظفين","كل ما سبق"],
+["مجموعة من السجلات التي تحتوي على بيانات مترابطة","الملف","الحقل","السجل","السمة"],
+["صف يحتوي على مجموعة حقول مرتبطة بكائن واحد","السجل","الحقل","الملف","المفتاح"],
+["التمثيل الفعلي لوحدات البيانات داخل السجل","الحقل","السجل","الملف","الجدول"],
+["طلبية تحتوي عدة منتجات، والمنتج يظهر في عدة طلبيات. العلاقة","متعدد إلى متعدد","واحد إلى واحد","واحد إلى متعدد","ذاتية"],
+["العلاقة بين الشركة المصنعة وموديل السيارة","واحد إلى متعدد","واحد إلى واحد","متعدد إلى متعدد","ذاتية"],
+["العلاقة بين المورد والسلعة","متعدد إلى متعدد","واحد إلى واحد","واحد إلى متعدد","ذاتية"],
+["العلاقة M:M بين كيانين تؤدي غالباً إلى عدد جداول","ثلاثة","واحد","اثنين","أربعة"],
+["القاعدة المعرفية المركزية لمجموعة بيانات مترابطة منطقياً ومشتركة","قواعد البيانات","نظام المعلومات","نظام إدارة قواعد البيانات","نظم ذكاء الأعمال"],
+["من مميزات قواعد البيانات","كل ما سبق","أمن وسرية البيانات","مشاركة البيانات","تحسين دعم القرار"],
+["النظام الذي يخزن البيانات ويعدلها ويسترجعها ويتحكم في الوصول إليها","نظام إدارة قواعد البيانات","نظام المعلومات","قواعد البيانات","نظم ذكاء الأعمال"],
+["Access و SQL Server و Oracle أمثلة على","أنظمة إدارة قواعد البيانات","أنظمة المعلومات","قواعد البيانات","أنظمة التشغيل"],
+["العناصر المتكاملة مع بعضها للحصول على المعلومات اللازمة لحل المشكلة","نظام المعلومات","نظام إدارة قواعد البيانات","قواعد البيانات","برامج التطبيقات"],
+["يتكون نظام المعلومات من","كل ما سبق","البيانات","المعالجة","المعلومات"],
+["البرامج التي ترسل طلبات إلى DBMS لتنفيذ احتياجات المستخدم","برامج التطبيقات","أدوات هندسة البرمجيات","نظام التشغيل","المستخدمون"],
+["اختصار RDBMS هو","Relational Data Base Management System","Relational Data Base Management Service","Relational Data Backup Management System","Data Binary Management System"],
+["من يضيفون ويحذفون ويعدلون البيانات في المؤسسة هم","المستخدم النهائي","مطورو النظام","مدير البيانات","مصممو القاعدة"],
+["العلاقة الثنائية في نموذج الكيانات والعلاقات لا يمكن أن تكون","Zero : Zero","1:1","1:M","M:M"]],
+T:[
+["مخطط ERD يستخدم في النموذج المفاهيمي.",1],
+["النمط الهرمي يخزن البيانات على هيئة جداول.",0,"التخزين على هيئة جداول خاص بالنمط العلائقي."],
+["النمط العلائقي لا يدعم علاقات M:M.",0],
+["يمكن اكتشاف بيانات جديدة أثناء التصميم المفاهيمي.",1],
+["الكيان يقابله العمود في التصميم المنطقي.",0,"الكيان يقابله الجدول."],
+["المفتاح الأساسي يعرّف كل سجل بشكل منفرد.",1],
+["المفتاح الأجنبي هو مفتاح أساسي في جدول يظهر في جدول آخر.",1],
+["الكيان القوي يعتمد وجوده على كيان آخر.",0,"هذا هو الكيان الضعيف."],
+["الحد الائتماني للعميل مثال على سمة.",1],
+["أسماء الأعمدة في الجدول تمثل الخصائص.",1],
+["السجل مجموعة من الملفات.",0,"الملف هو مجموعة سجلات."],
+["العلاقة بين المصنع والمنتج (مصانع متعددة ومنتجات متعددة) هي M:M.",1],
+["العلاقة بين القسم وموظفيه في الشركة من النوع M:M.",0,"هي طرف بأطراف (1:M)."],
+["من مميزات قواعد البيانات استقلالية البيانات عن البرامج.",1],
+["نظام المعلومات يتكون من البيانات فقط.",0]]},
+{t:"الجزء الثاني",p:"صفحات 6 – 10",
+M:[
+["من يمنح الصلاحيات للمتعاملين مع قاعدة البيانات","مدير قاعدة البيانات","مدير البيانات","المستخدم العادي","المستخدم الخبير"],
+["المسؤول عن تحديد وتنفيذ المبادئ المتسقة لمشكلات البيانات","مدير البيانات","مدير قاعدة البيانات","مطور البيانات","مستخدم البيانات"],
+["محللو النظم والمبرمجون الذين يصممون التطبيقات الجديدة","مطورو النظم","المستخدم النهائي","مدير البيانات","المستخدم العادي"],
+["من يتقن تكنولوجيا المعلومات ويباشر جميع أنشطة ومهام قاعدة البيانات","مدير قاعدة البيانات","مدير البيانات","مطور قاعدة البيانات","مستخدم البيانات","!الملزمة (س58) معلّمة «مطور قاعدة البيانات»، لكن الوصف ينطبق على مدير قاعدة البيانات. راجعها مع المدرس."],
+["مستخدم ليس على دراية بنظم إدارة قواعد البيانات","المستخدم العادي","المستخدم الخبير","مستخدم النظام","كل ما سبق"],
+["مستخدم على دراية بهيكل قواعد البيانات","المستخدم الخبير","المستخدم العادي","مستخدم النظام","كل ما سبق"],
+["أي مما يلي ليس من أنواع قواعد البيانات المذكورة","اللامركزية","العلائقية","الهرمية","الشبكية"],
+["الرمز الذي يمثل الجداول (الكيانات) في ERD","المستطيل","المربع","المعين","الشكل البيضاوي"],
+["الخاصية الوصفية التي تمتلكها كل مجموعة كيانات","السمة","الكيان","العلاقة","النموذج"],
+["يتكون نظام إدارة قواعد البيانات العلائقية من مجموعة من","الجداول","السجلات","المفاتيح","الحقول"],
+["يهدف التطبيع إلى","كل ما سبق","استخراج البيانات في صورة مثالية","إزالة البيانات المتكررة","التخلص من العلاقات المتعدية"],
+["من شروط النموذج الأول 1NF","لا توجد سمات متعددة القيم","إزالة الاعتمادية المتعدية","إزالة الاعتمادية الجزئية","وجود مفتاح أجنبي"],
+["النموذج الثاني 2NF يعالج","الاعتمادية الجزئية على المفتاح الأساسي","الاعتمادية المتعدية","السمات متعددة القيم","مجموعات التكرار"],
+["النموذج الثالث 3NF يتخلص من","العلاقات المتعدية","الاعتمادية الجزئية","السمات متعددة القيم","المفاتيح الأساسية"],
+["لغات نظام إدارة قواعد البيانات","جميع ما سبق","لغة التعريف","لغة الاستفسار","لغة المعالجة"],
+["اللغة المستخدمة في إنشاء الجداول وتعديلها وحذفها","DDL","DML","DQL","DCL"],
+["اللغة المستخدمة في إضافة البيانات وحذفها وتعديلها","DML","DDL","DCL","ERD"],
+["لاسترجاع بيانات محددة من القاعدة نستخدم","SELECT","UPDATE","INSERT","DELETE"],
+["لاسترجاع أكبر قيمة نستخدم","MAX","TOP","UPPER","MOST"],
+["أي العبارات ليست من أوامر DDL","UPDATE","ALTER","TRUNCATE","CREATE"],
+["لحذف عمود من داخل الجدول تستخدم العبارة","DROP","CLEAR","REMOVE","DELETE"],
+["لتعديل بيانات داخل عمود في الجدول نستخدم","UPDATE","ALTER TABLE","ADD","INSERT","!الملزمة (س80) معلّمة ALTER TABLE، لكنها تعدل هيكل الجدول. تعديل البيانات نفسها بـ UPDATE."],
+["لإضافة بيانات في جدول نستخدم","INSERT","ADD","UPDATE","RENAME"],
+["لتغيير اسم الجدول نستخدم ALTER TABLE مع","RENAME","ADD","UPDATE","INSERT"],
+["أوامر DML لا تتضمن","ALTER","SELECT","INSERT","DELETE"],
+["المسؤول عن التوصيف المنطقي لقاعدة البيانات","DDL","DML","DCL","لا شيء مما سبق","!الملزمة (س85) معلّمة DCL، لكن توصيف هيكل القاعدة وظيفة لغة التعريف DDL."],
+["اللغة التي تمكّن محدود المعرفة من التعامل مع النظام بسهولة","لغة الاستفسار","لغة التعريف","لغة المعالجة","لغة التوصيف"],
+["ترتيب وحدات البيانات من الأصغر إلى الأكبر","الخاصية، السجل، الجدول، قاعدة البيانات","قاعدة البيانات، السجل، الجدول، الخاصية","الجدول، السجل، الخاصية، قاعدة البيانات","السجل، الجدول، الخاصية، قاعدة البيانات"],
+["كل ما يلي ميزة لقواعد البيانات ما عدا","محدودية مشاركة البيانات","تقليل التكرار","استقلالية البيانات عن البرامج","فرض قيود السلامة"],
+["اختصار DDL هو","Data Definition Language","Data Dictionary Language","Data Descriptive Language","Data Design Logic"],
+["التصور المجرد للبيانات وليس له وجود فعلي","المخطط المنطقي","المخطط الداخلي","المخطط المادي","المخطط الخارجي"],
+["الطبقة التي تقدم لكل مستخدم منظوره الخاص","المخطط الخارجي","المخطط الداخلي","المخطط المادي","المخطط المنطقي"],
+["تحديد كيانات النظام وخواصها والعلاقات يتم في مرحلة","التحليل","التخطيط","الصيانة","الفحص"],
+["التأكد من أن النظام يلبي احتياجات المؤسسة يتم في مرحلة","الفحص","التخطيط","التحليل","تنفيذ النظام"],
+["تحويل التصور المنطقي إلى عمل فعلي على القاعدة يتم في مرحلة","تنفيذ النظام","التخطيط","التحليل","الفحص"]],
+T:[
+["مدير قاعدة البيانات يمنح الصلاحيات للمستخدمين.",1],
+["المستخدم العادي على دراية بهيكل قواعد البيانات.",0],
+["يُمثَّل الجدول في ERD بمستطيل.",1],
+["التطبيع يزيد من تكرار البيانات.",0],
+["النموذج الثاني يشترط أن يكون الجدول في النموذج الأول.",1],
+["TRUNCATE من أوامر DML.",0,"TRUNCATE من أوامر DDL."],
+["MAX تستخدم لاسترجاع أكبر قيمة.",1],
+["التصميم المادي يلي التصميم المنطقي مباشرة.",1],
+["رمز العلاقة في مخطط ERD هو الشكل البيضاوي.",0,"العلاقة تمثل بالمعين، والبيضاوي للصفة."],
+["يمكن اكتشاف كيانات جديدة في مرحلة التصميم المنطقي.",0],
+["تحتوي قاعدة البيانات على بيانات وعلاقات.",1],
+["أمر DELETE يمكن استخدام شرط WHERE معه.",1],
+["أمر DROP يستخدم معه شرط WHERE.",0],
+["SELECT * تستخدم لعرض كل أعمدة الجدول.",1],
+["النموذج المادي تمثيل مختصر للكيانات والعلاقات بينها.",0]]},
+{t:"الجزء الثالث",p:"صفحات 11 – 15",
+M:[
+["ماذا يحدث عند تشغيل استعلام بدون أي معايير","يعرض كل السجلات","تظهر رسالة خطأ","لا يعرض شيئاً","يحذف الجدول","!الملزمة (س111) تعتبر أنه تظهر رسالة خطأ، والصحيح في SQL أنه يعرض كل السجلات."],
+["اختصار DML هو","Data Manipulation Language","Data Management Logic","Data Modeling Language","Data Making Language"],
+["اختصار SQL هو","Structured Query Language","Simple Query Language","Standard Question Logic","System Query Link"],
+["أي مما يلي مثال على كيان","الموظف","اسم الموظف","راتب الموظف","تاريخ تعيينه"],
+["كل صف في الجدول في النموذج العلائقي يمثل","بيانات كيان واحد","اسم سمة","نوع البيانات","علاقة بين جدولين"],
+["لربط جدولين، المفتاح الأساسي في أحدهما يقابله في الآخر","المفتاح الأجنبي","المفتاح الثانوي","المفتاح الضعيف","المفتاح المشتق"],
+["لعرض كل أعمدة جدول BOOK_TABLE","SELECT * FROM BOOK_TABLE;","SELECT ALL BOOK_TABLE;","DISPLAY * BOOK_TABLE;","SHOW COLUMNS = BOOK_TABLE;"],
+["جدول BOOK_TABLE: لعرض رقم الكتاب والمؤلف والعنوان","SELECT BOOK-NO, Author, Title FROM BOOK_TABLE;","DISPLAY BOOK-NO, Author, Title FROM BOOK_TABLE;","SELECT BOOK-NO, Author, Title;","NONE OF THESE"],
+["شرط الكتب التي تزيد عن 500 صفحة واسمها Data Base","WHERE Pages > 500 AND Title = 'Data Base'","WHERE Pages > 500, Title LIKE 'DB'","WHERE Pages > '500' & Title = 'Data Base'","WHERE Pages < 500 AND Title = 'Data Base'"],
+["لإضافة سجل جديد إلى BOOK_TABLE","INSERT","UPDATE","REMOVE","CREATE"],
+["لمنح محمد أحمد صلاحية تحديث البيانات","GRANT UPDATE ON BOOK_TABLE TO 'محمد أحمد';","GRANT ON BOOK_TABLE TO 'محمد أحمد';","GRANT ALL ON BOOK_TABLE TO محمد أحمد","UPDATE BOOK_TABLE TO 'محمد أحمد';"],
+["متوسط السعر لكل مجموعة كتب لها نفس العنوان","SELECT Title, AVG(Price) FROM BOOK_TABLE GROUP BY Title;","SELECT AVG 'Price' FROM BOOK_TABLE GROUP BY Price;","SELECT AVG(Price) FROM BOOK_TABLE GROUP BY Price;","SELECT AVG Price FROM BOOK_TABLE;"],
+["العبارة الصحيحة لإنشاء جدول العملاء","CREATE TABLE Customer_T (...)","CREATE DATABASE Customer (...)","CREATE Customer TABLE (...)","GENERATE Customer_T (...)"],
+["الاسم الأول يبدأ بحرف A والمدينة Cairo","WHERE FirstName LIKE 'A%' AND City = 'Cairo'","WHERE FirstName = A* AND City LIKE 'Cairo'","WHERE FirstName LIKE (A/%) AND City = 'Cairo'","WHERE FirstName LIKE '%A' OR City = 'Cairo'"],
+["لإضافة عمود جديد إلى جدول","ALTER TABLE مع ADD","ALTER مع INSERT","ALTER TABLE مع COLUMN فقط","UPDATE مع ADD"],
+["أعلى وأقل ومتوسط الحد الائتماني لكل مدينة","SELECT MAX(Credit), MIN(Credit), AVG(Credit)\nFROM Customer_Table GROUP BY City;","SELECT Max, Min, AVG(Credit) GROUP BY City;","DISPLAY MAX(Credit) FROM Customer_Table;","SELECT MAX(Credit) FROM Customer_Table ORDER BY City;"],
+["اسم الطالب (الأول، الأب، الجد) يمثل صفة","مركبة","ضعيفة","مشتقة","متعددة القيم"],
+["تمثل الصفة متعددة القيم في ERD بشكل","بيضاوي مزدوج","مستطيل مزدوج","بيضاوي","معين"],
+["اللغة التي تستخدمها التطبيقات لاستدعاء البيانات من DBMS","SQL","DDL","ERD","HTML"],
+["إذا لم تحدد أسماء الأعمدة في INSERT","تُدخل القيم في كل أعمدة الجدول","تُوزع القيم عشوائياً","يحدث خطأ دائماً","تُدخل في العمود الأول فقط"],
+["لحقل نصي طوله ثابت n نستخدم","CHAR(n)","VARCHAR(n)","FIXED(n)","VARFIXED(n)"],
+["رقم واسم العملاء المقيمين في المنصورة","SELECT ID, Name FROM T WHERE city = 'Mansoura';","SELECT ID, Name FROM T ORDER BY 'Mansoura';","SELECT city FROM T WHERE Name = 'Mansoura';","SELECT ID, Name WHERE city = 'Mansoura' FROM T;"],
+["أسماء العملاء مرتبة أبجدياً تنازلياً","SELECT Name FROM T ORDER BY Name DESC;","SELECT Name FROM T ORDER BY DESC;","SELECT Name FROM T ORDER BY Name ASC;","SELECT Name FROM T GROUP BY DESC;","!في الملزمة ص15: Order by Desc ينقصها اسم العمود."],
+["العملاء الذين حدهم الائتماني أكثر من 10000","WHERE creadt > 10000","WHERE creadt < 10000","HAVING 10000","ORDER BY creadt 10000"],
+["الصيغة الصحيحة لإدراج عميل جديد","INSERT INTO T (ID, Name, city)\nVALUES (12213, 'Mahmoud', 'Alex');","INSERT INTO T (ID-Name-city)\nVALUES (12213, Mahmoud, Alex);","ADD INTO T VALUES (12213);","UPDATE T VALUES (12213, 'Mahmoud', 'Alex');","!في الملزمة ص15 الأعمدة مفصولة بشرطة والنصوص بدون علامات تنصيص، والصحيح فاصلة وتنصيص."],
+["تكرار البيانات نفسها في ملفات متعددة يسبب أساساً مشكلة","عدم اتساق البيانات","استقلالية البيانات","مشاركة البيانات","سلامة التطبيع"],
+["البيانات بعد معالجتها للوصول إلى نتائج مفيدة تسمى","معلومات","سجلات","ملفات","حقول"],
+["ERD مخطط لنمذجة","البيانات","العمليات","الشبكات","الواجهات"],
+["نموذج الكيانات والعلاقات يستخدم في مرحلة","التصميم المفاهيمي","التصميم المادي","الصيانة","الفحص"],
+["من مزايا قواعد البيانات","التحكم في تكرار البيانات","زيادة التكرار","عزل كل مستخدم بملفاته","ربط البيانات بالبرنامج"],
+["مجموعة السجلات المترابطة هي","الملف","الحقل","السمة","المفتاح"],
+["الترتيب التصاعدي في ORDER BY","هو الافتراضي حتى بدون ASC","يلزم كتابة ASC","يكتب UP","يكتب DESC"],
+["صلاحيات المستخدمين تمنح بالأمر","GRANT","ALTER","INSERT","SELECT"],
+["اسم الموظف وراتبه أمثلة على","السمات","الكيانات","العلاقات","الجداول"],
+["دالة حساب المتوسط في SQL","AVG","MEAN","MID","SUM"]],
+T:[
+["ليس ضرورياً كتابة ASC للترتيب التصاعدي.",1],
+["SQL اختصار لـ Structured Query Language.",1],
+["اسم الموظف وراتبه أمثلة على الكيانات.",0,"هما سمتان."],
+["المفتاح الثانوي يمكن أن يكون سمة غير مضافة (غير أساسية) في العلاقة.",1],
+["لا يوجد فرق بين نظام قاعدة البيانات ونظام إدارة قاعدة البيانات.",0],
+["مدير قاعدة البيانات مسؤول عن منح الصلاحيات للمستخدمين.",1],
+["الخاصية التي تحدد السجل بشكل فريد نوع من المفتاح الأجنبي.",0,"هي المفتاح الأساسي."],
+["ERD يصنف ضمن مخططات نمذجة العمليات.",0],
+["قواعد البيانات تخدم مستخدمين مختلفي الاحتياجات من قاعدة واحدة.",1],
+["أمن البيانات من أهم مميزات نظم الملفات التقليدية.",0],
+["البيانات هي المعلومات التي تمت معالجتها.",0,"العكس: المعلومات هي البيانات المعالجة."],
+["الحقل مجموعة من السجلات.",0],
+["VARCHAR يستخدم لنص طوله متغير.",1],
+["الصفة متعددة القيم تمثل ببيضاوي مزدوج.",1],
+["CHAR(n) طوله ثابت.",1]]},
+{t:"الجزء الرابع",p:"صفحات 16 – 19",
+M:[
+["أي مما يلي من أوامر DCL","GRANT","SELECT","CREATE","DROP"],
+["الأمر الذي يسحب الصلاحيات","REVOKE","DELETE","DROP","GRANT"],
+["أي مما يلي من أوامر DML","INSERT","CREATE","ALTER","GRANT"],
+["أي مما يلي من أوامر DDL","CREATE","SELECT","UPDATE","REVOKE"],
+["لتعديل هيكل جدول تم إنشاؤه","ALTER","UPDATE","SELECT","GRANT"],
+["لحذف جدول كامل","DROP","DELETE","REVOKE","SELECT"],
+["لمسح سجلات من جدول","DELETE","DROP","ALTER","RENAME"],
+["لتحديث اسم الجدول أو العمود","RENAME","UPDATE","INSERT","GRANT"],
+["مركز الصيانة: أي مما يلي كيان","الفني","رقم الفني","تخصص الفني","سعر القطعة"],
+["مركز الصيانة: من بيانات الجهاز","الرقم المسلسل واسم الصنف","رقم الهاتف والتخصص","السعر والتخصص","اسم الفني"],
+["مركز الصيانة: من بيانات العميل","رقمه واسمه ورقم الهاتف","تخصصه","سعره","رقمه المسلسل واسم الصنف"],
+["مركز الصيانة: تاريخ دخول الجهاز يسجل في","سجل الإصلاحات","سجل احتياجات الأجهزة","بيانات العميل","بيانات الفني"],
+["مركز الصيانة: عدد قطع الغيار يسجل في","سجل احتياجات الأجهزة","سجل الإصلاحات","بيانات الفني","بيانات العميل"],
+["مركز الصيانة: من بيانات قطع الغيار","رقم القطعة وسعرها","رقم الهاتف","التخصص","الرقم المسلسل للجهاز"],
+["المفتاح الأساسي في جدول Student_T","StudentID","FullName","Department","City"],
+["نوع البيانات المناسب لاسم الطالب","VARCHAR(30)","INT","DECIMAL(3,2)","DATE"],
+["النوع الصحيح لمعدل مثل 3.06","DECIMAL(3,2)","DECIMAL(1,2)","INT","CHAR(1)","!جدول السؤال ص18 مكتوب Decimal(1,2) وهي صيغة غير صحيحة؛ الحل ص19 استخدم DECIMAL(3,2)."],
+["أسماء الطلاب الذين معدلهم أكبر من 3.0","SELECT FullName FROM Student_T WHERE GPA > 3.0;","SELECT GPA FROM Student_T WHERE FullName > 3.0;","SELECT FullName FROM Student_T ORDER BY 3.0;","SELECT FullName WHERE GPA > 3.0;"],
+["عدد الطلاب في كل قسم","SELECT Department, COUNT(*) FROM Student_T GROUP BY Department;","SELECT COUNT(Department) FROM Student_T ORDER BY Level;","SELECT Department, SUM(Level) FROM Student_T;","SELECT Department FROM Student_T WHERE COUNT(*);"],
+["أعلى معدل في كل قسم","SELECT Department, MAX(GPA) FROM Student_T GROUP BY Department;","SELECT MAX(Department) FROM Student_T GROUP BY GPA;","SELECT Department, TOP(GPA) FROM Student_T;","SELECT Department, MIN(GPA) FROM Student_T GROUP BY Department;"],
+["أفضل 5 طلاب حسب GPA","ORDER BY GPA DESC LIMIT 5","ORDER BY GPA ASC LIMIT 5","GROUP BY GPA LIMIT 5","WHERE GPA = 5"],
+["إضافة الطالبة Sara إلى الجدول تبدأ بـ","INSERT INTO Student_T","UPDATE Student_T","ALTER TABLE Student_T","CREATE TABLE Student_T"],
+["منح كل الصلاحيات على جدول الطلاب","GRANT ALL PRIVILEGES ON Student_T TO ...","REVOKE ALL PRIVILEGES ON Student_T FROM ...","GRANT SELECT ON Student_T TO ...","ALTER Student_T TO ..."],
+["تعديل معدل الطالب Mohamed Ahmed","UPDATE Student_T SET GPA = 3.06\nWHERE FullName = 'Mohamed Ahmed';","ALTER TABLE Student_T SET GPA = 3.06;","INSERT INTO Student_T (GPA) VALUES (3.06);","UPDATE Student_T SET GPA = 3.06;"],
+["لسحب صلاحيات Mohamed Hassan","REVOKE ALL PRIVILEGES ON Student_T FROM ...","REVOKE ALL PRIVILEGES ON Student_T TO ...","DELETE PRIVILEGES FROM Student_T","DROP USER FROM Student_T"],
+["العبارة التي تحسب عدد الصفوف","COUNT(*)","SUM(*)","MAX(*)","AVG(*)"],
+["لتجميع النتائج حسب القسم","GROUP BY","ORDER BY","WHERE","LIMIT"],
+["DESC في ORDER BY معناها","ترتيب تنازلي","ترتيب تصاعدي","حذف التكرار","وصف الجدول فقط"],
+["DCL تختص بـ","الصلاحيات والتحكم","إنشاء الجداول","إدخال البيانات","رسم المخططات"],
+["SELECT تستخدم في","اختيار واسترجاع البيانات","إنشاء قاعدة البيانات","حذف جدول","منح صلاحية"],
+["CREATE تستخدم في","إنشاء قاعدة بيانات أو جدول","تحديث البيانات","سحب صلاحية","مسح السجلات"],
+["ماذا يحدث لو كتبت UPDATE بدون WHERE","تتعدل كل السجلات","يتعدل أول سجل فقط","لا يحدث شيء","يُحذف الجدول"],
+["لعرض الطلاب من مدينة المنصورة","WHERE City = 'Mansoura'","GROUP BY 'Mansoura'","ORDER BY Mansoura","SET City = 'Mansoura'"],
+["عمود سنة الالتحاق نوعه","INT","VARCHAR(10)","DECIMAL(3,2)","CHAR(15)"],
+["لترتيب العملاء حسب المدينة نستخدم","ORDER BY city","GROP BY 'city'","SORT city","WHERE city","!في الملزمة ص16 مكتوب Grop by 'city'، والمقصود «طبقاً للمدينة» أي ORDER BY city."]],
+T:[
+["GRANT و REVOKE من أوامر DCL.",1],
+["DROP من أوامر DML.",0],
+["DELETE تمسح سجلات من الجدول.",1],
+["ALTER تستخدم لتعديل هيكل الجدول.",1],
+["INSERT من أوامر DDL.",0],
+["في مركز الصيانة، الفني هو المختص بإصلاح الجهاز.",1],
+["في مركز الصيانة، قطع الغيار تطلب من المخازن.",1],
+["في مركز الصيانة، رقم الهاتف من بيانات الجهاز.",0],
+["StudentID هو المفتاح الأساسي لجدول الطلاب.",1],
+["GPA يخزن كنوع INT لأنه يقبل الكسور.",0],
+["COUNT(*) مع GROUP BY Department تعطي عدد طلاب كل قسم.",1],
+["ORDER BY GPA ASC تعرض أعلى المعدلات أولاً.",0],
+["REVOKE تمنح صلاحيات جديدة.",0],
+["UPDATE تستخدم مع SET.",1],
+["SELECT تحذف البيانات بعد عرضها.",0]]}];
+
+const X=[["المفتاح الأساسي قيد على عمود: قيمه لا تتكرر ولا تكون فارغة.", "ERD رسم للكيانات والعلاقات، ويُبنى في النموذج المفاهيمي.", "كل كيان يتحول إلى جدول.", "كل صفة للكيان تصبح عموداً في جدوله.", "الهرمي شجرة: أب واحد له عدة أبناء، أي 1:M.", "الشبكي يسمح للسجل بأكثر من أب، فيدعم M:M.", "العلائقي يمثل الأنواع الثلاثة باستخدام الجداول والمفاتيح.", "التصميم المفاهيمي يدرس المتطلبات، فقد تظهر بيانات لم تكن معروفة.", "التطبيع ينظم الجداول، ومكانه التصميم المنطقي.", "التصميم المادي ينفذ القاعدة فعلياً بجمل DDL.", "البيانات تُخزن في جداول تتكون من صفوف وأعمدة.", "المفتاح الأساسي قيمته فريدة، فيميز كل سجل عن غيره.", "وجوده في جدول آخر يربط الجدولين، ويسمى هناك مفتاحاً أجنبياً.", "الضم يطابق قيمة المفتاح الأجنبي مع المفتاح الأساسي.", "الكيان أي شيء له وجود ونريد تخزين بيانات عنه.", "الكيان الضعيف لا يُعرَّف وحده ويحتاج كياناً قوياً.", "العميل كيان، أما اسمه وجنسيته فصفات له.", "اسم الموظف صفة تصف الكيان «الموظف».", "الملف مكون من سجلات مترابطة.", "السجل صف واحد يجمع حقول كائن واحد.", "الحقل أصغر وحدة ذات معنى داخل السجل.", "لأن كل طرف يرتبط بعدة عناصر من الطرف الآخر.", "الشركة تنتج عدة موديلات، والموديل يتبع شركة واحدة.", "المورد يورد عدة سلع، والسلعة قد يوردها عدة موردين.", "جدولان للكيانين وجدول وسيط للعلاقة.", "قاعدة البيانات تحفظ البيانات المشتركة ووصفها لتلبية احتياجات المؤسسة.", "الأمن والمشاركة ودعم القرار كلها مميزات.", "DBMS برنامج وسيط بين المستخدمين وقاعدة البيانات.", "هي برامج تنشئ قواعد البيانات وتديرها.", "نظام المعلومات يجمع العناصر التي تحول البيانات إلى معلومات مفيدة.", "يأخذ بيانات ويعالجها فيخرج معلومات.", "برنامج التطبيق يرسل الطلب، ونظام الإدارة ينفذه.", "R تعني علائقي، ثم DBMS نظام إدارة قاعدة البيانات.", "المستخدم النهائي هو من يتعامل يومياً مع البيانات.", "العلاقة الثنائية لها ثلاثة أنواع: 1:1 و1:M وM:M.", "ERD أداة التصميم المفاهيمي.", "الهرمي يخزن البيانات في شكل شجرة.", "العلائقي يدعم M:M بجدول وسيط.", "هذه مرحلة جمع المتطلبات وفهمها.", "الكيان يصبح جدولاً، والصفة تصبح عموداً.", "لا تتكرر قيمته بين السجلات.", "وظيفته الربط بين الجدولين.", "القوي مستقل بذاته وله مفتاحه الخاص.", "لأنه يصف العميل.", "كل عمود يعبر عن صفة من صفات الكيان.", "السجل مجموعة حقول.", "كل من الطرفين يرتبط بعدد من الآخر.", "القسم له موظفون كثيرون، والموظف في قسم واحد.", "تغيير البيانات لا يفرض تعديل البرامج.", "يتكون من البيانات والمعالجة والمعلومات."], ["منح الصلاحيات من مهام DBA.", "مدير البيانات يضع السياسات، ومدير القاعدة ينفذها فنياً.", "هم من يبنون البرامج التي تستخدم القاعدة.", "DBA هو المسؤول عن متابعة القاعدة وأنشطتها.", "يستخدم التطبيقات دون معرفة بنظام الإدارة.", "الخبير يعرف هيكل القاعدة ويستطيع الاستعلام بنفسه.", "الأنواع المذكورة هي الهرمية والشبكية والعلائقية.", "المستطيل للكيان، والمعين للعلاقة، والبيضاوي للصفة.", "السمة تصف الكيان.", "العلائقي ينظم كل البيانات في جداول مرتبطة.", "التطبيع يقلل التكرار والشذوذ.", "1NF يتطلب قيمة واحدة في كل خانة.", "أي اعتماد عمود على جزء من مفتاح مركب.", "أي اعتماد عمود غير أساسي على عمود غير أساسي آخر.", "لكل وظيفة لغة: تعريف واستفسار ومعالجة.", "DDL تعرّف هيكل القاعدة.", "DML تعالج البيانات نفسها داخل الجداول.", "SELECT هي أمر الاسترجاع.", "MAX دالة ترجع أكبر قيمة في العمود.", "UPDATE يعدل بيانات، فهو من DML.", "الصيغة: ALTER TABLE ثم DROP COLUMN.", "UPDATE مع SET يغير القيم المخزنة.", "الصيغة: INSERT INTO ثم VALUES.", "الصيغة: ALTER TABLE ثم RENAME TO.", "ALTER يعدل الهيكل، فهو من DDL.", "المخطط المنطقي يُعرَّف بلغة التعريف.", "لغة الاستفسار قريبة من لغة الإنسان وسهلة التعلم.", "الخاصيات تكوّن سجلاً، والسجلات جدولاً، والجداول قاعدة.", "قواعد البيانات تسهل المشاركة ولا تحدها.", "اختصارها لغة تعريف البيانات.", "المنطقي يصف تنظيم البيانات دون تفاصيل تخزينها.", "الخارجي هو ما يراه كل مستخدم بحسب حاجته.", "التحليل يدرس البيانات المطلوبة والعلاقات بينها.", "الفحص (الاختبار) يقارن النظام بالمتطلبات.", "في التنفيذ تُنشأ القاعدة فعلياً.", "إدارة الصلاحيات من مسؤولياته.", "هذه صفة المستخدم الخبير.", "المستطيل يمثل الكيان الذي يصبح جدولاً.", "هدفه تقليل التكرار.", "كل مستوى تطبيع يبنى على الذي قبله.", "لأنه يمسح محتوى الجدول كعملية على هيكله.", "ترجع القيمة العظمى.", "الترتيب: مفاهيمي ثم منطقي ثم مادي.", "البيضاوي يمثل الصفة.", "اكتشاف الكيانات يتم في التصميم المفاهيمي.", "البيانات مرتبطة ببعضها بعلاقات.", "WHERE تحدد السجلات المطلوب حذفها.", "DROP يحذف الكائن كله، فلا يقبل شرطاً.", "النجمة تعني كل الأعمدة.", "هذا وصف نموذج ERD المفاهيمي، لا المادي."], ["غياب WHERE يعني عدم وجود تصفية.", "لغة معالجة البيانات.", "لغة الاستعلام الهيكلية.", "الموظف كيان، والباقي صفات له.", "الصف سجل واحد لعنصر واحد من الكيان.", "المفتاح الأجنبي يشير إلى المفتاح الأساسي.", "النجمة تختار جميع الأعمدة.", "الصيغة: SELECT الأعمدة FROM الجدول.", "AND تشترط تحقق الشرطين معاً.", "INSERT يضيف صفاً جديداً.", "GRANT تحدد الصلاحية ثم الجدول ثم المستخدم.", "GROUP BY يجمع حسب العنوان وAVG يحسب المتوسط.", "الصيغة: CREATE TABLE ثم اسم الجدول.", "'A%' تعني يبدأ بحرف A.", "ADD تضيف عموداً داخل ALTER TABLE.", "الدوال تحسب لكل مجموعة يكونها GROUP BY.", "الصفة المركبة تنقسم إلى أجزاء أصغر.", "البيضاوي المزدوج يدل على أكثر من قيمة.", "SQL هي لغة التخاطب مع نظام الإدارة.", "يجب حينها إعطاء قيمة لكل عمود بالترتيب.", "CHAR ثابت الطول، وVARCHAR متغير.", "WHERE تأتي بعد FROM.", "DESC تنازلي، ويجب ذكر العمود قبلها.", "علامة > تعني أكبر من.", "الأعمدة تفصل بفواصل والنصوص بين علامتي تنصيص.", "تعديل نسخة دون الأخرى يجعل البيانات متعارضة.", "المعالجة تحول البيانات إلى معلومات.", "ERD يصف البيانات وعلاقاتها، لا خطوات العمل.", "يرسم المفاهيم قبل اختيار طريقة التخزين.", "تقلل التكرار وتتحكم فيه.", "الملف يتكون من سجلات.", "ASC هو الوضع الافتراضي.", "GRANT تمنح وREVOKE تسحب.", "كلاهما يصف الموظف.", "AVG اختصار Average.", "إن لم تكتب ASC يرتب تصاعدياً تلقائياً.", "هذا هو الاسم الكامل.", "هما صفتان لكيان الموظف.", "يستخدم للبحث وقد تتكرر قيمه.", "نظام القاعدة أشمل، وDBMS هو البرنامج الذي يديرها.", "من مهام DBA.", "الذي يحدد السجل بشكل فريد هو المفتاح الأساسي.", "هو ضمن مخططات نمذجة البيانات.", "لكل مستخدم منظور خاص من القاعدة نفسها.", "الملفات التقليدية أضعف في الأمن.", "هذا التعريف ينطبق على المعلومات.", "هذا تعريف الملف.", "يأخذ مساحة بقدر النص الفعلي.", "لأنها تقبل عدة قيم.", "يحجز n حرفاً دائماً."], ["GRANT وREVOKE للتحكم في الصلاحيات.", "REVOKE عكس GRANT.", "INSERT يعالج البيانات.", "CREATE ينشئ هيكلاً جديداً.", "ALTER يغير الهيكل، وUPDATE يغير البيانات.", "DROP يحذف الجدول بهيكله وبياناته.", "DELETE يمسح السجلات ويبقي الجدول.", "RENAME لتغيير الأسماء.", "الفني له بيانات خاصة، والباقي صفاته.", "هذه بيانات الجهاز في نص المسألة.", "هذه بيانات العملاء في نص المسألة.", "نص المسألة: تاريخ الدخول في سجل الإصلاحات.", "نص المسألة: العدد في سجل احتياجات الأجهزة.", "هذه بيانات قطع الغيار في نص المسألة.", "رقم الطالب لا يتكرر.", "الاسم نص متغير الطول.", "ثلاثة أرقام منها رقمان بعد العلامة.", "WHERE تصفي الصفوف حسب المعدل.", "COUNT تعد الصفوف في كل قسم.", "MAX مع GROUP BY تعطي أعلى قيمة لكل قسم.", "ترتيب تنازلي ثم أخذ أول خمسة.", "إضافة صف تكون بـ INSERT.", "ALL PRIVILEGES تعني كل الصلاحيات.", "WHERE تحدد الطالب المطلوب فقط.", "السحب بـ REVOKE ويتبعها FROM.", "النجمة تعد كل الصفوف.", "GROUP BY يجمع الصفوف المتشابهة.", "اختصار Descending.", "Data Control Language للتحكم.", "أمر الاستعلام والعرض.", "أمر الإنشاء.", "بدون شرط يشمل التعديل كل الصفوف.", "WHERE تشترط المدينة.", "السنة عدد صحيح.", "ORDER BY للترتيب حسب عمود.", "هما للمنح والسحب.", "DROP من DDL.", "تحذف الصفوف وتبقي الهيكل.", "مثل إضافة عمود أو حذفه.", "INSERT من DML.", "نص المسألة يحدد الفني للإصلاح.", "نص المسألة: يتم طلبها من المخازن.", "رقم الهاتف من بيانات العميل.", "وهو محدد في جدول السؤال.", "INT لا يقبل الكسور، فنستخدم DECIMAL.", "تعد طلاب كل قسم على حدة.", "ASC تعرض الأقل أولاً.", "REVOKE تسحب الصلاحيات.", "الصيغة: UPDATE ثم SET ثم WHERE.", "SELECT تعرض فقط ولا تغير البيانات."]];
+S.forEach((s,i)=>{s.M.forEach((r,j)=>{r.x=X[i][j];r.id=i+'M'+j});s.T.forEach((r,j)=>{r.x=X[i][35+j];r.id=i+'T'+j})});
+const app=document.getElementById('app'),bar=document.getElementById('bar');
+const E=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null){let s=String(txt);const sql=/^(SELECT|GRANT|UPDATE|INSERT|WHERE)\b[\s\S]*[;=]/.test(s);if(/[\u0600-\u06FF]/.test(s)&&!sql){e.dir='rtl';s=s.replace(/[A-Za-z0-9*](?:[A-Za-z0-9 :._'%*=<>(),;\/-]*[A-Za-z0-9%)*;'])?/g,m=>/[A-Za-z]|\d:\d/.test(m)?'\u2066'+m+'\u2069':m)}e.textContent=s}return e};
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const last=o=>/^(كل ما سبق|جميع ما سبق|لا شيء مما سبق|NONE OF THESE)$/.test(o);
+function mc(r){const x=r.slice(1);const note=x[x.length-1].startsWith('!')?x.pop().slice(1):'';const s=shuf(x);return{id:r.id,x:r.x,q:r[0],o:[...s.filter(o=>!last(o)),...s.filter(last)],a:x[0],n:note}}
+const tf=r=>({id:r.id,x:r.x,q:r[0],o:['صح','خطأ'],a:r[1]?'صح':'خطأ',n:r[2]||''});
+const best={get(k){try{return localStorage.getItem('db-'+k)}catch(e){return null}},set(k,v){try{localStorage.setItem('db-'+k,v)}catch(e){}}};
+
+let stats={};try{stats=JSON.parse(best.get('stats'))||{}}catch(e){}
+const rate=id=>{const s=stats[id];return s?'معدل حلك للسؤال: '+Math.round(s[1]*100/s[0])+'% (صح '+s[1]+' من '+s[0]+')':'لسه ما اتحلش'};
+const isWrong=id=>{const s=stats[id];return !!s&&(s[2]!=null?!s[2]:s[1]<s[0])};
+const TOTAL=S.reduce((n,s)=>n+s.M.length+s.T.length,0);
+const ICONS=["<ellipse cx=\"12\" cy=\"5\" rx=\"8\" ry=\"3\"/><path d=\"M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3\"/>", "<rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M3 9h18M3 14.5h18M10 9v11\"/>", "<circle cx=\"8\" cy=\"15\" r=\"4.5\"/><path d=\"M11.5 11.5 20 3M16 7l3 3\"/>", "<path d=\"m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16\"/>", "<path d=\"M8 4h8v6a4 4 0 0 1-8 0zM8 6H4c0 3 1.5 5 4 5M16 6h4c0 3-1.5 5-4 5M12 14v4M8 21h8M9 18h6\"/>"];
+function live(b,ic,go){
+ b.onpointermove=e=>{const r=b.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;ic.style.transform='perspective(220px) rotateY('+x*40+'deg) rotateX('+-y*40+'deg) scale(1.12)'};
+ b.onpointerleave=()=>ic.style.transform='';
+ b.onclick=()=>{if(b.classList.contains('go'))return;b.classList.add('go');ic.style.transform='';const still=matchMedia('(prefers-reduced-motion: reduce)').matches;setTimeout(()=>{if(b.isConnected)go()},still?0:450)};
+}
+const STAT_ICONS=['<path d="M12 3 3 8l9 5 9-5zM3 12.5l9 5 9-5M3 17l9 5 9-5"/>','<circle cx="12" cy="12" r="9"/><path d="m7.5 12.5 3 3 6-6.5"/>','<circle cx="12" cy="12" r="9"/><path d="m8.5 8.5 7 7m0-7-7 7"/>'];
+function login(){
+ document.body.classList.remove('solving');scrollTo(0,0);bar.hidden=true;
+ const f=E('form','login'),orb=E('span','num');orb.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>';
+ const lab=E('span',null,'اكتب اسمك');lab.id='who-l';
+ const inp=E('input');inp.id='who';inp.maxLength=30;inp.autocomplete='name';inp.setAttribute('aria-labelledby','who-l');inp.value=best.get('user')||'';
+ const err=E('div','err');err.setAttribute('role','alert');
+ const go=E('button','primary','دخول');go.type='submit';
+ f.append(orb,E('h1',null,'تسجيل الدخول'),E('p',null,'امتحانات قواعد البيانات'),E('div','author','إعداد: أحمد الشرايدي'),lab,inp,err,go);
+ f.onsubmit=e=>{e.preventDefault();const n=inp.value.trim();if(!n){err.textContent='اكتب اسمك الأول علشان تدخل';inp.focus();return}who=n;best.set('user',n);menu()};
+ app.replaceChildren(f);
+}
+let who='';
+function menu(){document.body.classList.remove('solving');scrollTo(0,0);
+ app.replaceChildren(E('h1',null,'امتحانات قواعد البيانات'),E('div','author','إعداد: أحمد الشرايدي'),E('p',null,'اختار امتحان. أول ما تختار إجابة يظهر الصح وتحته الشرح. الاختيار مرة واحدة.'));
+ bar.hidden=true;
+ const solved=Object.keys(stats).length,left=TOTAL-solved,errors=Object.keys(stats).filter(isWrong).length,pc=Math.round(solved*100/TOTAL);
+ const hi=E('div','hi'),lo=E('button','out','تسجيل خروج');lo.onclick=login;hi.append(E('strong',null,'أهلاً يا '+who),lo);app.append(hi);
+ const d=E('div','stats');
+ const pool=()=>S.flatMap(s=>[...s.M.map(mc),...s.T.map(tf)]);
+ [['كل الأسئلة',TOTAL,'من غير الشامل',()=>true],['اتحلت',solved,pc+'% · باقي '+left,q=>stats[q.id]],['الأخطاء',errors,errors?Math.round(errors*100/solved)+'% من المحلول':'مفيش أخطاء',q=>isWrong(q.id)]].forEach((x,i)=>{
+  const c=E('button','stat'),ic=E('span','num');ic.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+STAT_ICONS[i]+'</svg>';
+  const val=E('b',null,x[1]);c.append(ic,E('span',null,x[0]),val,E('small',null,x[2]));
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){const t0=performance.now();const step=t=>{const k=Math.min(1,Math.max(0,(t-t0)/600));val.textContent=Math.round(x[1]*k);if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
+  live(c,ic,()=>{const list=shuf(pool().filter(x[3]));if(list.length)exam(x[0],'',list);else c.classList.remove('go')});
+  d.append(c)});
+ app.append(d);
+ const m=E('div','menu');
+ let n=0;const add=(label,sub,key,make,cls)=>{const b=E('button',cls);const v=best.get(key);const t=E('span','txt');t.append(E('strong',null,label),E('span',null,sub+(v?' · أعلى درجة '+v:'')));const ic=E('span','num');ic.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true">'+ICONS[cls?4:n++]+'</svg>';b.append(ic,t);const ids=Object.keys(stats),total=key==='all'?TOTAL:50,got=key==='all'?ids.length:ids.filter(x=>x[0]===key[1]).length;
+  const pr=E('i','prog'),fill=E('i');fill.style.width=Math.round(got*100/total)+'%';pr.append(fill);
+  t.append(E('span',null,'اتحل '+got+' من '+total),pr);
+  live(b,ic,()=>exam(label,key,make()));
+  m.append(b)};
+ S.forEach((s,i)=>add(s.t+' ('+s.p+')','35 اختياري + 15 صح وغلط','s'+i,()=>[...shuf(s.M).map(mc),...shuf(s.T).map(tf)]));
+ add('الامتحان الشامل','100 سؤال: 70 اختياري + 30 صح وغلط','all',()=>{
+  const M=[],T=[];S.forEach((s,i)=>{M.push(...shuf(s.M).slice(0,i<2?18:17));T.push(...shuf(s.T).slice(0,i<2?8:7))});
+  return[...shuf(M).map(mc),...shuf(T).map(tf)]},'primary');
+ app.append(m);
+}
+function exitBtn(label){
+ const b=E('button','out'),ic=E('span','xi');ic.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h5a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-5M10 8l-4 4 4 4M6 12h10"/></svg>';
+ b.append(ic,E('span',null,label));live(b,ic,menu);return b}
+function exam(title,key,list){document.body.classList.add('solving');
+ const out=exitBtn('خروج من الأسئلة');const head=E('div','head');head.append(E('h2',null,title),out);app.replaceChildren(head);scrollTo(0,0);
+ let done=0,ok=0;const wrong=[];
+ const info=E('span');
+ function update(){
+  info.textContent='اتحل '+done+' · باقي '+(list.length-done)+' من '+list.length+' · صح '+ok;
+  bar.replaceChildren(info);
+  if(done<list.length)return;
+  info.id='score';info.textContent=ok+' / '+list.length+' ('+Math.round(ok*100/list.length)+'%)';
+  if(key&&ok>=(parseInt(best.get(key))||0))best.set(key,ok+'/'+list.length);
+  if(wrong.length){const again=E('button','primary','حل الغلط تاني ('+wrong.length+')');again.onclick=()=>exam('مراجعة الأخطاء','',shuf(wrong));bar.append(again)}
+ }
+ list.forEach((it,i)=>{const c=E('section','q');const rt=E('span','rate',rate(it.id));const top=E('div','qtop');top.append(E('span','rate','سؤال '+(i+1)+' من '+list.length),rt);c.append(top,E('h3',null,(i+1)+'. '+it.q));
+  it.o.forEach((o,k)=>{const l=E('label'),r=E('input');r.type='radio';r.name='q'+i;r.id='q'+i+'-'+k;r.value=o;const mk=E('b','mk',o==='صح'&&it.o.length===2?'✓':o==='خطأ'&&it.o.length===2?'✕':['أ','ب','ج','د','هـ'][k]);mk.setAttribute('aria-hidden','true');l.append(r,mk,E('span',null,o));c.append(l);
+   r.onchange=()=>{const good=o===it.a;done++;if(good)ok++;else wrong.push(it);
+    const s=stats[it.id]||[0,0];stats[it.id]=[s[0]+1,s[1]+(good?1:0),good?1:0];best.set('stats',JSON.stringify(stats));rt.textContent=rate(it.id);
+    c.querySelectorAll('label').forEach(lb=>{const inp=lb.querySelector('input');inp.disabled=true;
+     if(inp.value===it.a){lb.classList.add('ok');lb.querySelector('.mk').textContent='✓';const w=E('div','why');w.append(E('div',null,'الشرح: '+it.x));if(it.n)w.append(E('div',null,'تنبيه: '+it.n));lb.after(w)}
+     else if(inp.checked){lb.classList.add('bad');lb.querySelector('.mk').textContent='✕'}});
+    const v=E('div','verdict',good?'✓ إجابة صحيحة':'✕ إجابة غلط، الصح متعلّم بالسماوي');v.setAttribute('role','status');c.append(v);
+    update()}});
+  app.append(c)});
+  app.append(bar);bar.hidden=false;update();
+}
+const bg=document.getElementById('bg');
+for(let i=0;i<70;i++){const d=document.createElement('i');d.className='drop';
+ d.style.cssText='left:'+(i*37.7)%108+'%;height:'+(14+(i*7)%22)+'px;opacity:'+(.2+(i%5)*.1)+';animation-duration:'+(.8+(i%7)*.16)+'s;animation-delay:-'+(i*.29)%2+'s';bg.append(d)}
+// each wave repeats every 600 units, so sliding by half its width loops without a seam
+[['#0c4a6e',150,30,17,.75],['#0369a1',115,24,12,.7],['#38bdf8',75,18,8,.45]].forEach(([color,height,a,sec,op])=>{
+ let path='M0 40';for(let x=0;x<2400;x+=600)path+=' C'+(x+150)+' '+(40-a)+' '+(x+150)+' '+(40-a)+' '+(x+300)+' 40 S'+(x+450)+' '+(40+a)+' '+(x+600)+' 40';
+ bg.insertAdjacentHTML('beforeend','<svg viewBox="0 0 2400 160" preserveAspectRatio="none" style="height:'+height+'px;animation-duration:'+sec+'s;opacity:'+op+'"><path fill="'+color+'" d="'+path+' V160 H0Z"/></svg>')});
+login();
+</script>
+
+</body></html>
